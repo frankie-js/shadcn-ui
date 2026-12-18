@@ -52,6 +52,10 @@ const nextConfig = {
       "@phosphor-icons/react",
       "@remixicon/react",
     ],
+    cpus: process.env.CPUS ? Number(process.env.CPUS) : undefined,
+    staticGenerationMaxConcurrency: process.env.STATIC_GENERATION_MAX_CONCURRENCY
+      ? Number(process.env.STATIC_GENERATION_MAX_CONCURRENCY)
+      : undefined,
   },
   outputFileTracingIncludes: {
     "/*": [
