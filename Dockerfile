@@ -1,4 +1,4 @@
-FROM node:20.18.1-bookworm-slim
+FROM node:24-bookworm-slim
 
 COPY --from=oven/bun:1 /usr/local/bin/bun /usr/local/bin/bun
 
